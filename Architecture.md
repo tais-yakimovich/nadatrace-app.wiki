@@ -3,7 +3,8 @@
 To provide a clear picture of how the app is structured and how different components interact.
 
 **Architecture Diagram**
-[image]
+
+![architectureDia-sketch](https://github.com/user-attachments/assets/97ea9a16-79b5-48cc-ba0a-174ecd6cb1fa)
 
 ***
 
