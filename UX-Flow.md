@@ -5,6 +5,17 @@ Describe how users interact with the app from login to using core features.
 
 ## Wireframes
 [image]
+![homepage](https://github.com/user-attachments/assets/cb31f8d5-2c30-41cd-9f7a-bd5f2d5fe588)
+![signup](https://github.com/user-attachments/assets/96f9c941-e9e5-433b-9a18-88d2a5a65e72)
+![discover](https://github.com/user-attachments/assets/4e348790-3b52-405f-be8d-b447d27fa5ed)
+![tracking-screen](https://github.com/user-attachments/assets/a79b6ee7-ceb8-48f6-be8c-44da1690f2f5)
+![orders](https://github.com/user-attachments/assets/962014ac-ac06-470c-b562-15b248d88f0c)
+![cartPage](https://github.com/user-attachments/assets/13a9122d-94f8-4e69-8b31-5fd98b2c96f4)
+![profileSett](https://github.com/user-attachments/assets/243e9591-f2a3-4f90-a2bd-ec8f82e1923f)
+![updatePay](https://github.com/user-attachments/assets/dbd8966f-7e8e-4be9-8268-99d82d0d02f2)
+![updateShipping](https://github.com/user-attachments/assets/cc3b2659-0d78-4dc2-a864-2f50a8f3a61d)
+
+
 
 ***
 
