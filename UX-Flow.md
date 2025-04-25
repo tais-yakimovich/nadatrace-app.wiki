@@ -4,7 +4,6 @@ Describe how users interact with the app from login to using core features.
 ***
 
 ## Wireframes
-[image]
 ![homepage](https://github.com/user-attachments/assets/cb31f8d5-2c30-41cd-9f7a-bd5f2d5fe588)
 ![signup](https://github.com/user-attachments/assets/96f9c941-e9e5-433b-9a18-88d2a5a65e72)
 ![discover](https://github.com/user-attachments/assets/4e348790-3b52-405f-be8d-b447d27fa5ed)
