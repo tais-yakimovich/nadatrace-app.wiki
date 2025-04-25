@@ -3,20 +3,9 @@ This section outlines the structure of the Firestore collections used in the Nad
 
 
 ***
-<html>
-<body>
-<!--StartFragment--><h3 data-start="489" data-end="515" class="">Collection: <code data-start="508" data-end="515">users</code></h3>
-<p data-start="517" data-end="600" class="">Each document in this collection represents a registered user of the Nadatrace App.</p>
-<h4 data-start="602" data-end="618" class=""><strong data-start="607" data-end="618">Fields:</strong></h4>
-<div class="group pointer-events-none relative flex justify-center *:pointer-events-auto"><span class="pointer-events-none absolute start-full top-4 z-10 hidden h-full w-fit ps-2 md:block" data-state="closed"><button class="hover:bg-token-main-surface-secondary text-token-text-secondary pointer-events-auto rounded-lg px-1 py-1 opacity-0 transition-opacity duration-200 group-focus-within:opacity-100 group-hover:opacity-100"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="icon-md-heavy"><path fill-rule="evenodd" clip-rule="evenodd" d="M7 5C7 3.34315 8.34315 2 10 2H19C20.6569 2 22 3.34315 22 5V14C22 15.6569 20.6569 17 19 17H17V19C17 20.6569 15.6569 22 14 22H5C3.34315 22 2 20.6569 2 19V10C2 8.34315 3.34315 7 5 7H7V5ZM9 7H14C15.6569 7 17 8.34315 17 10V15H19C19.5523 15 20 14.5523 20 14V5C20 4.44772 19.5523 4 19 4H10C9.44772 4 9 4.44772 9 5V7ZM5 9C4.44772 9 4 9.44772 4 10V19C4 19.5523 4.44772 20 5 20H14C14.5523 20 15 19.5523 15 19V10C15 9.44772 14.5523 9 14 9H5Z" fill="currentColor"></path></svg></button></span><div class="tableContainer horzScrollShadows relative">
-Field Name | Type | Format | Description
--- | -- | -- | --
-birthdate | string | date-time | Timestamp representing the user’s date of birth. Stored as Firestore Timestamp.
-created_time | string | date-time | The exact time the user account was created in Firestore. Used for analytics and auditing.
-display_name | string | — | The user’s chosen display name in the app UI.
-email | string | email | The user’s email address. Must be a valid email format.
-photo_url | string | uri | Direct URL to the user's profile picture. Typically stored in Firebase Storage or imported via OAuth providers.
-uid | string | — | Unique identifier assigned by Firebase Auth. Used as the document ID and for referencing users across collections.
+**Collection _users_**
+Each document in this collection represents a registered user of the Nadatrace App.
+
 
 </div></div>
 <h4 data-start="1523" data-end="1549" class=""><strong data-start="1528" data-end="1549">Example Document:</strong></h4>
