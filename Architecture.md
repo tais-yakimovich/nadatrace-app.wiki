@@ -1,6 +1,6 @@
 ## Purpose
 
-To provide a clear picture of how the app is structured and how different components interact.
+This document provides a comprehensive overview of the architecture of the Nadatrace app, detailing both the frontend and backend components. It highlights the structure, major components, libraries, and tools used to ensure the app delivers a seamless and efficient user experience. Additionally, it explains how these components interact with each other and provides a clear picture of how the app is structured.
 
 **Architecture Diagram**
 
@@ -9,11 +9,23 @@ To provide a clear picture of how the app is structured and how different compon
 ***
 
 ## Frontend Architecture
+The frontend of the Nadatrace app is built using FlutterFlow, a visual development platform that simplifies the creation of UI components and app pages. This architecture is designed for modularity, scalability, and ease of collaboration among the development team.
 
 * Built using FlutterFlow with Dart/Flutter as the underlying language.
 * Pages: HomePage, Discover, Cart, MySubscription, Settings, Orders, Product Page, Tracking, PaymentInfo, Update Shipping 
 * State management through FlutterFlow state logic
 * Navigation: Tabbed interface + stack-based routing for deep links
+
+### Major Components
+
+* **Pages:** Pages represent distinct screens or views within the app. Each page is composed of various widgets and layouts that define the user interface and interactivity.
+
+* **Widgets:** FlutterFlow provides a set of core widgets to build the app’s interface. Key widgets include:
+* * **Button Widget:** Used for user interactions such as submitting forms or navigating between pages.
+* * **TextField Widget:** Allows users to input text, such as for login, registration, or data entry forms.
+* * **ListView Widget:** Displays a scrollable list of items, ideal for presenting data like user-generated content or app resources.
+
+**UI Design:** The visual design of the app is initially created using Figma, ensuring that the UI aligns with the app's brand and user experience goals. Once the designs are approved, they are implemented in FlutterFlow, where they are connected to the app’s functionality.
 
 ***
 
