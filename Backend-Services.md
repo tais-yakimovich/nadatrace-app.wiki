@@ -42,15 +42,15 @@ In Nadatrace, we use Remote Config to perform A/B testing on the Discover Page L
 ![remore config](https://github.com/user-attachments/assets/69f08ca7-069d-462d-ab69-5286604885a8)
 
 * Enable Remote Config: Activated.
- Parameter Set:
-* Name: discoverPageLayout
-* Type: Boolean
-* Default Value: false
-* Condition: 1 condition controlling which layout is shown.
+>  Parameter Set:
+> * Name: discoverPageLayout
+> * Type: Boolean
+> * Default Value: false
+> * Condition: 1 condition controlling which layout is shown.
 
 ### Behavior:
-If discoverPageLayout = true: show alternative Discover Page Layout after sign-in.
-If discoverPageLayout = false: show original Discover Page Layout after login.
+* If discoverPageLayout = true: show alternative Discover Page Layout after sign-in.
+* If discoverPageLayout = false: show original Discover Page Layout after login.
 
 ## A/B Testing Stucture:
 Group | Condition | Layout Shown
