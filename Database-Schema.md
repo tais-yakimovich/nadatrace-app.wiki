@@ -3,7 +3,7 @@ This section outlines the structure of the Firestore collections used in the Nad
 
 
 ***
-**##Collection _users_**
+##**Collection _users_**
 
 * Purpose: This collection contains the documents that represent the user information for their account. Each document represents a single user.
 * Document ID: This is the uid generated automatically to represent this document.
@@ -21,7 +21,7 @@ This section outlines the structure of the Firestore collections used in the Nad
 
 
 ***
-**##Collection _nps_response_**
+##**Collection _nps_response_**
 * Purpose: This collection contains the documents that represent the user information for their feedback. Each document represents a single user's feedback.
 * Document ID: This is the uid generated automatically to represent this document.
 * Document structure: Each document in the nps_response collection represents an individual user's response and contains fields that describe their ratings for the app. A user document is structured as follows:
