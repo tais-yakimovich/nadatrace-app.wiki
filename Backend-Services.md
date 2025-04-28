@@ -16,8 +16,8 @@
 * The database security rules are set by Flutterflow and Firebase.
 * Firestore rules restrict access by userId
 > Rules:
-> Write/read access
-> Delete/create access
+> * Write/read access
+> * Delete/create access
 * Only authenticated users can read/write their own data
 
 ***
