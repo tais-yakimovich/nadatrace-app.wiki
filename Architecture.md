@@ -22,9 +22,9 @@ The frontend of the Nadatrace app is built using FlutterFlow, a visual developme
 * **Pages:** Pages represent distinct screens or views within the app. Each page is composed of various widgets and layouts that define the user interface and interactivity.
 
 * **Widgets:** FlutterFlow provides a set of core widgets to build the app’s interface. Key widgets include:
- * **Button Widget:** Used for user interactions such as submitting forms or navigating between pages.
- * **TextField Widget:** Allows users to input text, such as for login, registration, or data entry forms.
- * **ListView Widget:** Displays a scrollable list of items, ideal for presenting data like user-generated content or app resources.
+*  * **Button Widget:** Used for user interactions such as submitting forms or navigating between pages.
+*  * **TextField Widget:** Allows users to input text, such as for login, registration, or data entry forms.
+*  * **ListView Widget:** Displays a scrollable list of items, ideal for presenting data like user-generated content or app resources.
 
 **UI Design:** The visual design of the app is initially created using Figma, ensuring that the UI aligns with the app's brand and user experience goals. Once the designs are approved, they are implemented in FlutterFlow, where they are connected to the app’s functionality.
 
@@ -35,13 +35,18 @@ The frontend of the Nadatrace app is built using FlutterFlow, a visual developme
 
 ### Interaction with Backend
 
-The frontend communicates with the backend via API calls, sending and receiving data from Firebase services like Firestore and Firebase Authentication. For example, when a user logs in, the frontend interacts with Firebase Authentication to verify credentials and authenticate the user.
+The frontend communicates with the backend via API calls, sending and receiving data from Firebase services like Firestore and Shopify Authentication with OAuth. For example, when a user logs in, the frontend interacts with Shopify Authentication to verify credentials and authenticate the user.
 
 ***
 
 ## Backend Architecture
 
-* Firebase Firestore for real-time data storage
-* Shopify Authentication with OAuth
+### Key Components
+
+* Firebase the core platform for backend services: real-time data storage and analytics
+* Firestore a NoSQL database that stores user data, app-related information, and various other content related to the app.
+* Shopify Authentication with OAuth is a service for secure user authentication
 * Firebase Cloud Functions for background processing (e.g., carbon calculation)
 * Shopify API used for login, new user sign up, purchases, product metadata, and orders
+* Firebase Analytics a service that provides insights into app usage and user behavior, helping to track key metrics and improve user experience.
+
