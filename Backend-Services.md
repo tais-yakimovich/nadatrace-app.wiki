@@ -20,8 +20,33 @@
 
 ## Metrics/Analytics
 
-* Firebase Analytics tracks usage behavior: daily active users, time from last Login, NPS survey results
-* Google Analytics tracs: 
+
+> Metrics and analytics in the Nadatrace app are collected to:
+> * Monitor user engagement and behavior
+> * Evaluate feature success and app performance
+> * Support A/B testing (Remote Config experiments)
+> * Drive continuous app improvement based on real data
+> * Identify bottlenecks, crashes, or user drop-off points
+
+### Services Used For Metrics Collection:
+
+Firebase Analytics is the primary backend service for metrics collection.
+
+Service | Purpose
+-- | --
+Firebase Analytics | Main platform for capturing user events and app usage data.
+Firebase Remote Config | Works with Analytics for A/B testing and feature rollout tracking.
+FlutterFlow Analytics Integration | Automatically tracks page views, user sessions, and critical flows.
+
+## Remote Config Metrics
+
+When running A/B tests via Firebase Remote Config, metrics are tied to experiment IDs.
+Firebase Analytics automatically logs:
+* User assignment to a particular experiment group
+* The resulting behavior for each group (e.g., session time, page interaction)
+> For example:
+> If a user sees Layout A or Layout B, Firebase Analytics associates their event stream with the corresponding layout version.
+> Firebase automatically records engagement or conversion differences between groups for statistical analysis.
 
 ***
 
@@ -58,7 +83,8 @@ Group | Condition | Layout Shown
 A | False (default) | Original Discover Page Layout
 B | True (alternate) | New Discover Page Layout
 
-
-
-
+### Fetch Behavior
+* Remote Config parameters are fetched during app startup/login.
+* FlutterFlow automatically caches Remote Config values to ensure performance.
+* If the fetch is successful, the new value for discoverPageLayout is applied dynamically without an app update.
 
