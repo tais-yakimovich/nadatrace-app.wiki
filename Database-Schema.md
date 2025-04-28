@@ -31,3 +31,49 @@ This section outlines the structure of the Firestore collections used in the Nad
   "responseText": "Best app ever!",   
   "userid": "/users/User123"
 }
+
+***
+## JSON Schema
+
+This section displays the JSON schema of the documents within the Firestore following the 305Soft standard JSON schema format.
+
+### Users:
+
+`{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nadatrace.app/schemas/users.json",
+  "title": "User Document",
+  "type": "object",
+  "properties": {
+    "birthdate": {
+      "type": "string",
+      "format": "date-time",
+      "description": "User's birthdate as a Firestore timestamp"
+    },
+    "created_time": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Account creation time"
+    },
+    "display_name": {
+      "type": "string",
+      "description": "Name displayed in the app"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "description": "User's email address"
+    },
+    "photo_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "URL of the user's profile picture"
+    },
+    "uid": {
+      "type": "string",
+      "description": "Unique Firebase user ID"
+    }
+  },
+  "required": ["birthdate", "created_time", "display_name", "email", "photo_url", "uid"]
+}
+`
