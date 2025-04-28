@@ -39,7 +39,7 @@ This section displays the JSON schema of the documents within the Firestore foll
 
 ### Users:
 
-`{
+{
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://nadatrace.app/schemas/users.json",
   "title": "User Document",
@@ -76,4 +76,28 @@ This section displays the JSON schema of the documents within the Firestore foll
   },
   "required": ["birthdate", "created_time", "display_name", "email", "photo_url", "uid"]
 }
-`
+
+### nps-response:
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nadatrace.app/schemas/nps-response.json",
+  "title": "NPS Response Document",
+  "type": "object",
+  "properties": {
+    "uid": {
+      "type": "string",
+      "pattern": "^/users/[A-Za-z0-9_-]+$",
+      "description": "Reference path to the user document"
+    },
+    "rating": {
+      "type": "string",
+      "description": "NPS score, possibly with emoji"
+    },
+    "responseText": {
+      "type": "string",
+      "description": "User's free-form response"
+    }
+  },
+  "required": ["uid", "rating", "responseText"]
+}
