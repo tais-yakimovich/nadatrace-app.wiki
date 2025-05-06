@@ -4,7 +4,7 @@ This document provides a comprehensive overview of the architecture of the Nadat
 
 **Architecture Diagram**
 
-![architectureDia-sketch](https://github.com/user-attachments/assets/97ea9a16-79b5-48cc-ba0a-174ecd6cb1fa)
+![DB-architecture](https://github.com/user-attachments/assets/f2439c27-8397-4701-a481-d67fef30c10a)
 
 ***
 
