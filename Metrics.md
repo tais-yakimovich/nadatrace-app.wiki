@@ -1,5 +1,7 @@
 ## Metrics Description - HEART Framework
 
+The HEART framework is a UX metrics system developed by Google, used to track and evaluate the overall user experience. It guides product decisions through five key categories:
+
 **Happiness:**
 An in-app Net Promoter Score (NPS) survey asking, “How likely are you to recommend this app?”. The data from this survey will be stored in our database (most likely in NPS collection with associated user id for each response). Implemented in the app as Feedback surveys on Discover page content
 
@@ -20,6 +22,17 @@ Percentage of successful checkouts or subscription updates.
 ***
 ## Metrics Collection
 
-* Firebase Analytics: screen views, event tracking
+ Firebase Analytics: 
+
+* User activity tracking
+* Page visit monitoring
+* Performance metrics
+* User engagement patterns
+* User Feedback Collection
+* NPS survey responses
+* User satisfaction measurements
+
+Feature usage data:
+
 * Custom events (e.g., add_to_cart, calculate_impact)
 
