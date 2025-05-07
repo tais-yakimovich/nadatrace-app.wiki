@@ -3,11 +3,6 @@
 * Shopify OAuth for user login and ID
 * Firebase Authentication for session handling and Firestore access control
 
-***
-
-## Cloud Functions
-
-[cloud functions code examples with descriptions]
 
 ***
 
