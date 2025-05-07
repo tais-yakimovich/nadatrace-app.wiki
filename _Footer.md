@@ -25,3 +25,16 @@ This API is used to retrieve product data from the NadaTrace store, such as titl
 **Sample Request:**
 ```http
 GET https://nadatrace.co/products/compostable-sandwich-bag.js
+
+## Shopify Authentication API (Custom FlutterFlow Action)
+
+### Purpose
+This custom action enables email/password authentication with a Shopify store using the `shopify_flutter` package. It handles both account creation and sign-in, returning the customer access token on success.
+
+---
+
+### Action: `shopifyLoginAction`
+
+**Function Signature:**
+```dart
+Future<String?> shopifyLoginAction(String email, String password)
