@@ -1,4 +1,4 @@
-## F. API Documentation
+## API Documentation
 
 ### Purpose
 This API is used to retrieve product data from the NadaTrace store, such as titles, descriptions, prices, and images, to dynamically display compostable product information inside the app. It supports structured data retrieval through defined JSON paths and is managed within the app's API configuration interface.
