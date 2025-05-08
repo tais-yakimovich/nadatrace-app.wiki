@@ -26,20 +26,6 @@ This API is used to retrieve product data from the NadaTrace store, such as titl
 ```http
 GET https://nadatrace.co/products/compostable-sandwich-bag.js
 
-### Request and Response Formats
-
-**Request Format:**
-
-- **Method:** `GET`
-- **Headers:** None required
-- **Query Params:**  
-  - `product-name` (Optional): Used for dynamic retrieval if multiple product endpoints are implemented.
-  
-**Sample Request:**
-```http
-GET https://nadatrace.co/products/compostable-sandwich-bag.js
-```
-
 ---
 
 ## Shopify Authentication API (Custom FlutterFlow Action)
